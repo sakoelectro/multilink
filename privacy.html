@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a6c4f" />
+  <title>Politique de confidentialité — MultiLink</title>
+  <meta name="description" content="Politique de confidentialité et gestion des cookies de MultiLink (application Android et PWA Web)." />
+  <link rel="canonical" href="https://sakoelectro.github.io/multilink/privacy.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:site_name" content="MultiLink" />
+  <meta property="og:title" content="Politique de confidentialité — MultiLink" />
+  <meta property="og:description" content="Découvrez comment MultiLink protège vos données, sessions WhatsApp locales et informations d'abonnement." />
+  <meta property="og:url" content="https://sakoelectro.github.io/multilink/privacy.html" />
+  <meta property="og:image" content="https://sakoelectro.github.io/multilink/og-preview.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Politique de confidentialité — MultiLink" />
+  <meta name="twitter:description" content="Protection des données, stockage local et cookies sur MultiLink." />
+  <meta name="twitter:image" content="https://sakoelectro.github.io/multilink/og-preview.png" />
+  <link rel="icon" type="image/png" href="./icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="legal-shell stack">
+    <header class="paywall-header">
+      <div class="row">
+        <div class="brand-mark">M</div>
+        <div>
+          <h2>MultiLink</h2>
+          <p class="small muted">Politique de confidentialité</p>
+        </div>
+      </div>
+      <a class="btn btn-outline btn-sm" href="./index.html">← Retour à l'app</a>
+    </header>
+
+    <div class="card stack">
+      <div>
+        <span class="pill">Mise à jour : décembre 2026</span>
+        <h1 style="margin-top:10px;">Politique de confidentialité</h1>
+        <p class="muted small" style="margin-top:6px;">
+          La présente politique explique quelles données sont collectées par MultiLink (application Android et application Web PWA), comment elles sont utilisées et quels sont vos droits.
+        </p>
+      </div>
+
+      <section class="stack-sm">
+        <h3>1. Responsable et nature du service</h3>
+        <p class="small">
+          MultiLink est un outil de productivité indépendant permettant d'organiser plusieurs comptes WhatsApp via le portail officiel <strong>web.whatsapp.com</strong> (mode Appareils connectés), d'envoyer des messages directs, d'utiliser des réponses rapides et de gérer des notes CRM locales. MultiLink n'est ni affilié, ni sponsorisé, ni approuvé par WhatsApp LLC ou Meta Platforms, Inc.
+        </p>
+      </section>
+
+      <section class="stack-sm">
+        <h3>2. Données collectées lors de la connexion</h3>
+        <p class="small">
+          Pour lier et vérifier votre abonnement de 30 jours sur Web et Android, MultiLink utilise l'authentification Google via Firebase Authentication et stocke dans Cloud Firestore uniquement :
+        </p>
+        <ul class="legal-list small">
+          <li>Votre identifiant unique Google (<strong>UID</strong>).</li>
+          <li>Votre adresse e-mail Google et votre nom d'affichage (pour identifier votre compte lors d'un paiement SasPay ou en espèces).</li>
+          <li>Le statut de votre abonnement (<code>status</code>, <code>planId</code>, <code>expiresAt</code>, méthode de règlement).</li>
+        </ul>
+      </section>
+
+      <section class="stack-sm">
+        <h3>3. Données conservées exclusivement sur votre appareil</h3>
+        <p class="small">
+          MultiLink ne copie et ne lit jamais vos discussions WhatsApp sur ses serveurs. Les éléments suivants restent stockés <strong>localement</strong> sur votre téléphone ou navigateur (Room / WebView ProfileStore sur Android, <code>localStorage</code> sur la PWA) :
+        </p>
+        <ul class="legal-list small">
+          <li>Vos sessions WhatsApp Web (cookies WebView isolés par profil sur Android).</li>
+          <li>Votre répertoire de comptes, signatures, modèles de messages, brouillons, notes CRM, rappels et code PIN local.</li>
+        </ul>
+      </section>
+
+      <section class="stack-sm">
+        <h3>4. Paiements (SasPay et espèces)</h3>
+        <p class="small">
+          Les règlements en ligne de 12 000 FCFA sont effectués directement sur la page sécurisée <strong>SasPay</strong> (<code>link.saspay.me</code>). MultiLink ne collecte ni ne stocke aucun numéro de carte bancaire ou code Mobile Money. En cas de paiement en espèces, l'administrateur active manuellement votre durée de 30 jours sur votre fiche d'abonnement.
+        </p>
+      </section>
+
+      <section class="stack-sm">
+        <h3>5. Cookies et stockage local</h3>
+        <p class="small">
+          La version Web utilise des cookies et stockages locaux strictement nécessaires à la session Google/Firebase, à la mise en cache hors ligne (Service Worker) et à l'enregistrement de vos modèles et préférences (thème, indicatif, choix de consentement aux cookies). Vous pouvez modifier votre choix à tout moment depuis le bouton « Cookies » en bas de page ou dans les Réglages.
+        </p>
+      </section>
+
+      <section class="stack-sm">
+        <h3>6. Conservation et suppression de vos données</h3>
+        <p class="small">
+          Vous pouvez supprimer toutes vos données locales à tout moment en effaçant les données du navigateur ou de l'application Android. Pour demander la suppression de votre fiche utilisateur et d'abonnement dans Firestore, contactez le support en précisant votre adresse e-mail ou votre UID Google.
+        </p>
+      </section>
+    </div>
+
+    <footer class="legal-footer row-between row-wrap">
+      <div class="row-wrap">
+        <a href="./index.html">Application MultiLink</a>
+        <a href="./terms.html">Conditions générales</a>
+      </div>
+      <span class="small muted">MultiLink · Politique de confidentialité</span>
+    </footer>
+  </div>
+</body>
+</html>
